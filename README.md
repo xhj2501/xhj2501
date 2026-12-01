@@ -1,11 +1,11 @@
 ### Welcome 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C489%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C490%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-557%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-558%20hrs%2040%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-68.99%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-69.00%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -13,43 +13,44 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    23 hrs 38 mins      ████████████████████░░░░░   79.16 % 
-Text                     1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.59 % 
-PowerShell               1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
-TeX                      1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 % 
-Python                   1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Other                    27 hrs 26 mins      █████████████████████░░░░   84.43 % 
+PowerShell               1 hr 17 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.96 % 
+Text                     1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+Python                   50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.59 % 
+Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
 
 🔥 Editors: 
-Chrome                   17 hrs 48 mins      ███████████████░░░░░░░░░░   59.65 % 
-Unknown Editor           9 hrs               ████████░░░░░░░░░░░░░░░░░   30.18 % 
-Cursor                   2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.84 % 
-Edge                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.01 % 
-MicrosoftWord            12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Chrome                   20 hrs 16 mins      ████████████████░░░░░░░░░   62.39 % 
+Unknown Editor           8 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   24.77 % 
+Cursor                   3 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
+Edge                     50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.57 % 
+MicrosoftWord            2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 💻 Operating System: 
-Windows                  29 hrs 51 mins      █████████████████████████   100.00 % 
+Windows                  32 hrs 30 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 37 mins (25.54%)
+⏱ AI Coding Time: 8 hrs 24 mins (25.87%)
 
-✍️ 259 lines written by AI, 23 lines written by hand (91.84% AI-written)
+✍️ 344 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 0 Input Tokens, 0 Output Tokens
+🔤 1,399,696 Input Tokens, 23,057 Output Tokens
 
-💵 $0.00 Estimated AI Cost This Week
+💵 $12.95 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 105 AI Prompts
+🧠 36 AI Sessions, 120 AI Prompts
 
-Grok                     264 lines           █████████████████████████   100.00 % 
+Grok                     346 lines           █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.84% of written lines came from AI
-📄 Detailed Prompter — average 619 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 14.56% of changed lines were hand-edited
+🤖 AI-Driven — 100.0% of written lines came from AI
+📄 Detailed Prompter — average 647 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -69,6 +70,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 30/11/2026 00:42:52 UTC
+ Last Updated on 01/12/2026 08:44:38 UTC
 <!--END_SECTION:waka-->
 
