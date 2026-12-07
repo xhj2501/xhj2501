@@ -13,27 +13,27 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    29 hrs 14 mins      ███████████████████████░░   93.35 % 
-PowerShell               38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
-YAML                     32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-Python                   23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
-TeX                      9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+Other                    27 hrs 16 mins      ███████████████████████░░   92.95 % 
+PowerShell               37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+YAML                     32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
+Python                   23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+TeX                      9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 
 🔥 Editors: 
-Chrome                   23 hrs 25 mins      ███████████████████░░░░░░   74.75 % 
-Unknown Editor           4 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Cursor                   1 hr 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.71 % 
-Edge                     1 hr 12 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
-Excel                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
+Chrome                   21 hrs 39 mins      ██████████████████░░░░░░░   73.83 % 
+Unknown Editor           4 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Cursor                   1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+Edge                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+Excel                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 💻 Operating System: 
-Windows                  31 hrs 19 mins      █████████████████████████   100.00 % 
+Windows                  29 hrs 20 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 1 min (12.83%)
+⏱ AI Coding Time: 4 hrs (13.64%)
 
 ✍️ 271 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
@@ -41,7 +41,7 @@ Windows                  31 hrs 19 mins      ███████████�
 
 💵 $0.30 Estimated AI Cost This Week
 
-🧠 26 AI Sessions, 89 AI Prompts
+🧠 25 AI Sessions, 89 AI Prompts
 
 Grok                     214 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -49,7 +49,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
 📝 Concise Prompter — average 433 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -70,6 +70,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 00:31:23 UTC
+ Last Updated on 07/12/2026 00:35:32 UTC
 <!--END_SECTION:waka-->
 
