@@ -1,9 +1,9 @@
 ### Welcome 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C491%20hrs%2050%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C492%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-561%20hrs%2031%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-562%20hrs%204%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-69.06%20million%20lines%20of%20code-blue?style=flat)
 
@@ -13,44 +13,44 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    27 hrs 16 mins      ███████████████████████░░   92.95 % 
-PowerShell               37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-YAML                     32 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
-Python                   23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
-TeX                      9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Other                    22 hrs 40 mins      █████████████████████░░░░   83.31 % 
+Python                   2 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
+PowerShell               41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.55 % 
+HTML                     21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.33 % 
+Text                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🔥 Editors: 
-Chrome                   21 hrs 39 mins      ██████████████████░░░░░░░   73.83 % 
-Unknown Editor           4 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
-Cursor                   1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
-Edge                     1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
-Excel                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
+Chrome                   15 hrs 22 mins      ██████████████░░░░░░░░░░░   56.48 % 
+Codex Vscode             5 hrs 47 mins       █████░░░░░░░░░░░░░░░░░░░░   21.29 % 
+Unknown Editor           3 hrs 21 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
+Cursor                   1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+Edge                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.69 % 
 
 💻 Operating System: 
-Windows                  29 hrs 20 mins      █████████████████████████   100.00 % 
+Windows                  27 hrs 12 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs (13.64%)
+⏱ AI Coding Time: 8 hrs 50 mins (32.52%)
 
-✍️ 271 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 900 lines written by AI, 26 lines written by hand (97.19% AI-written)
 
-🔤 114,129 Input Tokens, 1,909 Output Tokens
+🔤 5,027,604 Input Tokens, 213,448 Output Tokens
 
-💵 $0.30 Estimated AI Cost This Week
+💵 $61.91 Estimated AI Cost This Week
 
-🧠 25 AI Sessions, 89 AI Prompts
+🧠 40 AI Sessions, 158 AI Prompts
 
-Grok                     214 lines           █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      679 lines           ████████████████████░░░░░   80.55 % 
+Grok                     164 lines           █████░░░░░░░░░░░░░░░░░░░░   19.45 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 433 characters per prompt
+🤖 AI-Driven — 97.19% of written lines came from AI
+📝 Concise Prompter — average 389 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🚀 High AI Trust — 7.5% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -70,6 +70,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:35:32 UTC
+ Last Updated on 08/12/2026 06:17:28 UTC
 <!--END_SECTION:waka-->
 
