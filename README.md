@@ -1,11 +1,11 @@
 ### Welcome 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C492%20hrs%2010%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C492%20hrs%2022%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-562%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-562%20hrs%2016%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-67.87%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-69.06%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -13,44 +13,44 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    18 hrs 37 mins      █████████████████████░░░░   84.58 % 
-Python                   2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
-HTML                     21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.64 % 
-Text                     19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
-PowerShell               16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
+Other                    13 hrs 45 mins      ████████████████████░░░░░   81.49 % 
+Python                   1 hr 55 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.39 % 
+Text                     27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
+HTML                     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+PowerShell               16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
 
 🔥 Editors: 
-Chrome                   13 hrs 5 mins       ███████████████░░░░░░░░░░   59.41 % 
-Codex Vscode             4 hrs 32 mins       █████░░░░░░░░░░░░░░░░░░░░   20.62 % 
-Unknown Editor           2 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.48 % 
-Cursor                   52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.94 % 
-Edge                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+Chrome                   9 hrs 21 mins       ██████████████░░░░░░░░░░░   55.47 % 
+Codex Vscode             4 hrs 3 mins        ██████░░░░░░░░░░░░░░░░░░░   24.03 % 
+Unknown Editor           1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
+Cursor                   50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
+Edge                     28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.77 % 
 
 💻 Operating System: 
-Windows                  22 hrs 1 min        █████████████████████████   100.00 % 
+Windows                  16 hrs 52 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 37 mins (30.07%)
+⏱ AI Coding Time: 5 hrs 59 mins (35.53%)
 
-✍️ 724 lines written by AI, 26 lines written by hand (96.53% AI-written)
+✍️ 235 lines written by AI, 26 lines written by hand (90.04% AI-written)
 
-🔤 4,151,246 Input Tokens, 154,334 Output Tokens
+🔤 3,347,939 Input Tokens, 118,150 Output Tokens
 
-💵 $58.21 Estimated AI Cost This Week
+💵 $55.18 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 101 AI Prompts
+🧠 25 AI Sessions, 81 AI Prompts
 
-GPT                      679 lines           ███████████████████████░░   93.78 % 
-Grok                     45 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
+GPT                      190 lines           ████████████████████░░░░░   80.85 % 
+Grok                     45 lines            █████░░░░░░░░░░░░░░░░░░░░   19.15 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 96.53% of written lines came from AI
-📝 Concise Prompter — average 331 characters per prompt
+🤖 AI-Driven — 90.04% of written lines came from AI
+📝 Concise Prompter — average 256 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 9.16% of changed lines were hand-edited
+🚀 High AI Trust — 23.7% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -70,6 +70,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 04:00:13 UTC
+ Last Updated on 10/12/2026 07:53:57 UTC
 <!--END_SECTION:waka-->
 
