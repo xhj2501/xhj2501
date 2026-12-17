@@ -1,7 +1,7 @@
 ### Welcome 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C493%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C493%20hrs%2036%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-562%20hrs%2046%20mins-blue?style=flat)
 
@@ -13,43 +13,42 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    17 hrs 25 mins      ███████████████████████░░   91.93 % 
-Groff                    30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
-Markdown                 29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-PowerShell               22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
-Text                     9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+Other                    19 hrs 15 mins      ███████████████████████░░   93.54 % 
+Groff                    53 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+PowerShell               22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
+Text                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-Chrome                   15 hrs 8 mins       ████████████████████░░░░░   79.88 % 
-Edge                     1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
-Unknown Editor           1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
-Cursor                   46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.05 % 
-Word                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Chrome                   17 hrs 24 mins      █████████████████████░░░░   84.56 % 
+Edge                     1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.55 % 
+Unknown Editor           1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
+Word                     17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Cursor                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
 
 💻 Operating System: 
-Windows                  18 hrs 57 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 7 mins (5.94%)
+⏱ AI Coding Time: 29 mins (2.42%)
 
-✍️ 71 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 15 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 676,052 Input Tokens, 45,673 Output Tokens
+🔤 191,435 Input Tokens, 3,098 Output Tokens
 
-💵 $7.89 Estimated AI Cost This Week
+💵 $3.63 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 14 AI Prompts
+🧠 5 AI Sessions, 6 AI Prompts
 
-GPT                      56 lines            ████████████████████░░░░░   78.87 % 
-Grok                     15 lines            █████░░░░░░░░░░░░░░░░░░░░   21.13 % 
+Grok                     15 lines            █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 147 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 64 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -70,6 +69,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:34:54 UTC
+ Last Updated on 17/12/2026 22:27:10 UTC
 <!--END_SECTION:waka-->
 
