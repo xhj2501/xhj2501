@@ -13,27 +13,27 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    26 hrs 18 mins      ███████████████████████░░   93.44 % 
-Groff                    1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.49 % 
-PowerShell               17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+Other                    25 hrs 10 mins      ███████████████████████░░   93.83 % 
+Groff                    1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.10 % 
+PowerShell               17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🔥 Editors: 
-Chrome                   24 hrs 35 mins      ██████████████████████░░░   87.34 % 
-Edge                     1 hr 50 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-Unknown Editor           1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
-Word                     38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-Cursor                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+Chrome                   24 hrs 54 mins      ███████████████████████░░   92.79 % 
+Edge                     1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 % 
+Word                     38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
+Cursor                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
+Unknown Editor           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 % 
 
 💻 Operating System: 
-Windows                  28 hrs 7 mins       █████████████████████████   99.88 % 
-Linux                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+Windows                  26 hrs 48 mins      █████████████████████████   99.87 % 
+Linux                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 19 mins (1.17%)
+⏱ AI Coding Time: 19 mins (1.19%)
 
 ✍️ 0 lines written by AI, 4 lines written by hand (0.0% AI-written)
 
@@ -41,7 +41,7 @@ Linux                    2 mins              ░░░░░░░░░░░�
 
 💵 $0.07 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 3 AI Prompts
+🧠 3 AI Sessions, 3 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
@@ -69,6 +69,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 21:40:29 UTC
+ Last Updated on 20/12/2026 21:57:07 UTC
 <!--END_SECTION:waka-->
 
