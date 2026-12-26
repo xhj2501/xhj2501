@@ -13,20 +13,20 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    21 hrs 7 mins       █████████████████████████   99.62 % 
-Groff                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
-Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Other                    18 hrs 29 mins      █████████████████████████   99.57 % 
+Groff                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
+Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 🔥 Editors: 
-Chrome                   19 hrs 59 mins      ████████████████████████░   94.27 % 
-Edge                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
-Word                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
-Excel                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
-Cursor                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Chrome                   17 hrs 38 mins      ████████████████████████░   95.01 % 
+Edge                     44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+Word                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+Excel                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Cursor                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 💻 Operating System: 
-Windows                  21 hrs 10 mins      █████████████████████████   99.84 % 
-Linux                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Windows                  18 hrs 32 mins      █████████████████████████   99.82 % 
+Linux                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -52,6 +52,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 23:13:05 UTC
+ Last Updated on 26/12/2026 22:22:39 UTC
 <!--END_SECTION:waka-->
 
