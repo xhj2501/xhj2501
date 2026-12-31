@@ -5,7 +5,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-562%20hrs%2046%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-69.60%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-69.61%20million%20lines%20of%20code-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -13,22 +13,21 @@
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages: 
-Other                    25 hrs 53 mins      ████████████████████████░   97.48 % 
-Python                   32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.06 % 
-TeX                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+Other                    24 hrs 57 mins      ████████████████████████░   97.52 % 
+Python                   30 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+TeX                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 BibTeX                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-Chrome                   24 hrs 31 mins      ███████████████████████░░   92.34 % 
-Word                     1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.28 % 
-Edge                     42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
-Cursor                   7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
-Excel                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+Chrome                   23 hrs 40 mins      ███████████████████████░░   92.52 % 
+Word                     1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.44 % 
+Edge                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.71 % 
+Cursor                   5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 💻 Operating System: 
-Windows                  26 hrs 26 mins      █████████████████████████   99.55 % 
-Linux                    7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Windows                  25 hrs 30 mins      █████████████████████████   99.66 % 
+Linux                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -68,6 +67,6 @@ IL Assembly              1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/xhj2501/xhj2501/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 23:59:56 UTC
+ Last Updated on 31/12/2026 23:55:08 UTC
 <!--END_SECTION:waka-->
 
